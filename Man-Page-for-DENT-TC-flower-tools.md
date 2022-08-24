@@ -1,4 +1,4 @@
-# Name
+# Commands
 
 - **iptables-unroll** - Compile JUMP/GOTO statements in an
   `iptables-save` ruleset file into a compatible format. The output
