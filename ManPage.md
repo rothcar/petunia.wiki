@@ -113,16 +113,16 @@ sudo systemctl status petunia.service
 
 # Scenarios
 
-## Bootup or change in NCM config
+## Bootup or change in firewall config
 
 The `petunia` service that is launched at startup will load the
-IPTABLES and TC filter at bootup time. If a new config is generated
+IPTABLES rules and TC filters at bootup time. If a new config is generated
 then the service should be restarted.
 
 ```
 #1. delete old rules if any
 iptables -F
-#2. load the NCM iptable rules
+#2. load the IPTABLES rules
 iptables-restore /tmp/dent.iptables
 #3. save the filter table for TC filter load
 iptables-save -t filter  > /tmp/iptables.rules
