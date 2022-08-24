@@ -74,7 +74,7 @@ for IPTABLES.
 
 # References
 
-- [Dent TC tool man page](ManPage.md)
+- [Dent TC tool man page](ManPage)
 - [tc-flower man-page](url:https://man7.org/linux/man-pages/man8/tc-flower.8.html)
 - atomic ACL update in IPTABLES using
   [iptables-restore](url:https://github.com/wertarbyte/iptables/blob/master/iptables-restore.c)
