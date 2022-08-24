@@ -123,9 +123,6 @@ for IPTABLES.
   configuration that is currently used in IHM store deployments. What
   is supported and what is not is not part of this document, there
   will be a separate review for this.
-- **Upstreaming this work** - This is something that we should do
-  eventually (it touches dentOS but not Amazon-specific IP) but this
-  is not a gating factor for this work to proceed.
 
 # Architecture
 
