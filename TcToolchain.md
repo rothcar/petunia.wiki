@@ -329,8 +329,6 @@ If we are concerned about traffic leakage during the time between (2)
 and (3) we may want to adjust the default policy in (1) to drop
 traffic.
 
-(% style="background-color:#f1c40f" %)[update] A new service named IhmNetProdTcPersist.service is created in the ztp process that will be running before network online target to install all the acl rules in both iptables and tc flower. refer the [man](https://w.amazon.com/bin/view/IHM/NetworkEngineering/projects/DENT/TcPersistence/ManPage/) page for the usage of the tools and service 
-
 ## Support for interactive rule maintenance
 
 The IPTABLES CLI has rich support for editing rule sets in place,
