@@ -77,23 +77,23 @@ for IPTABLES.
 - [Dent TC tool man page](ManPage)
 - [tc-flower man-page](https://man7.org/linux/man-pages/man8/tc-flower.8.html)
 - atomic ACL update in IPTABLES using
-  [iptables-restore](url:https://github.com/wertarbyte/iptables/blob/master/iptables-restore.c)
+  [iptables-restore](https://github.com/wertarbyte/iptables/blob/master/iptables-restore.c)
   There, note that there is a specific API call into _libipt_ to load a set of ACLs atomically.
 - Notes from Mellanox on
-  [tc-flower](url:https://github.com/Mellanox/mlxsw/wiki/ACLs). Includes
+  [tc-flower](https://github.com/Mellanox/mlxsw/wiki/ACLs). Includes
   useful discussion of filter blocks and filter chains.
 - Gentoo Linux has a useful
-  [README](url:https://wiki.gentoo.org/wiki/Traffic_shaping) that
+  [README](https://wiki.gentoo.org/wiki/Traffic_shaping) that
   explains shaping in layman’s terms.
 - Documentation for the
-  [libnl interface to tc](url:http://www.infradead.org/~tgr/libnl/doc/api/group__tc.html)
+  [libnl interface to tc](http://www.infradead.org/~tgr/libnl/doc/api/group__tc.html)
   (not complete).
 - Home page for
-  [iproute2](url:https://wiki.linuxfoundation.org/networking/iproute2)
+  [iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
   (parent package for TC)
-- [Source code](url:https://git.kernel.org/pub/scm/network/iproute2/iproute2.git)
+- [Source code](https://git.kernel.org/pub/scm/network/iproute2/iproute2.git)
   for iproute2. Marvel in the g(l)ory of the
-  [TC sources](url:https://git.kernel.org/pub/scm/network/iproute2/iproute2.git/tree/tc).
+  [TC sources](https://git.kernel.org/pub/scm/network/iproute2/iproute2.git/tree/tc).
 
 # Out of Scope and Non-Goals
 
