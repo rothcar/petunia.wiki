@@ -126,7 +126,7 @@ for IPTABLES.
 
 In the absence of a "true" TC persistence mechanism, our approach will
 be to intercept the IPTABLES rules already in use (either the scripted
-rules in a ZTP config, or the interactive rules an engineer types in)
+rules in an initial config, or the interactive rules an engineer types in)
 and translate them on-the-fly into an appropriate TC config.
 
 To do this, we need to sanitize the existing IPTABLES interfaces
@@ -137,7 +137,7 @@ config may change:
 1. at boot time, when a default/empty set of rules is constructed
 2. at recovery time, if an on-disk set of rules is to be restored from
    local storage
-3. at ZTP time, when a complete set of rules is spelled out for the
+3. at initial configuration time, when a complete set of rules is spelled out for the
    device
 4. at the CLI, when an engineer is hand-editing firewall entries.
 
@@ -305,15 +305,15 @@ to verify in practice.
 
 (% style="background-color:#f1c40f" %)[update] we are using option 2 with filter blocks.
 
-## Integration with boot scripts/ZTP
+## Integration with boot scripts
 
-Assuming that the ZTP script is just a script (a sequence of
+Assuming that the startup configuration is just a script (a sequence of
 less-specific to more-specific ACL rules) we need to insert the TC
-translation/phandover at the appropriate point.
+translation/handover at the appropriate point.
 
 1. At boot time, the device has some sort of default behavior ("allow
    all" or "drop all")
-1. When the ZTP script runs and builds up an IPTABLES rule set, the
+1. When the configuration script runs and builds up an IPTABLES rule set, the
    switchdev device is still implementing the policy in (1), since the
    device is forwarding in hardware while the IPTABLES rules are only
    implemented in the kernel -- effectively, just for the CPU-bound
@@ -321,7 +321,7 @@ translation/phandover at the appropriate point.
 1. When the IPTABLES configuration is complete, we need to translate
    the TC actions and export them to hardware offload, as a sort of
    'commit' action. This would be invoked automatically as part of the
-   ZTP lifecycle.
+   device lifecycle.
 
 If we are concerned about traffic leakage during the time between (2)
 and (3) we may want to adjust the default policy in (1) to drop
