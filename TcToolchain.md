@@ -215,7 +215,7 @@ A sliced IPTABLES rule set wastes too many hardware resources on a
 switchdev system, since each interface may contain a copy of the same
 rules as applied to an adjacent interface. Scoreboarding, attempts to
 find commonality horizontally, by identifying individual rules that
-have common sets of interfaces. This only enhances compression of the
+have common sets of interfaces. This only enhances compression if the
 common sets of interfaces end up spanning _all interfaces_ in a
 shared block, in which case a single rule can be substituted that does
 not specify an interface. For instance, let’s say we have a a 48-port
