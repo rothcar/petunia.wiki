@@ -250,7 +250,7 @@ decision.  If we assume that the interfaces on a device are
 partitioned by functionality (downstream ports, upstream ports,
 management ports) there should exist a partition of shared blocks that
 achieves good results via scoreboarding. The drawback is that this
-partitioning is hard to determine _a priori//. This is equivalent to
+partitioning is hard to determine _a priori_. This is equivalent to
 a bin-packing type problem, and is likely NP-hard.
 
 ## Rule Generation In TC
