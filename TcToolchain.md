@@ -120,9 +120,7 @@ for IPTABLES.
 - **Support for everything that IPTABLES supports** - We are limiting
   the scope of this work to the subset of (existing) IPTABLES features
   that can be implemented in TC/switchdev, that means the
-  configuration that is currently used in IHM store deployments. What
-  is supported and what is not is not part of this document, there
-  will be a separate review for this.
+  configuration that is currently used in typical ACL deployments.
 
 # Architecture
 
