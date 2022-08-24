@@ -75,7 +75,7 @@ for IPTABLES.
 # References
 
 - [Dent TC tool man page](ManPage)
-- [tc-flower man-page](url:https://man7.org/linux/man-pages/man8/tc-flower.8.html)
+- [tc-flower man-page](https://man7.org/linux/man-pages/man8/tc-flower.8.html)
 - atomic ACL update in IPTABLES using
   [iptables-restore](url:https://github.com/wertarbyte/iptables/blob/master/iptables-restore.c)
   There, note that there is a specific API call into _libipt_ to load a set of ACLs atomically.
